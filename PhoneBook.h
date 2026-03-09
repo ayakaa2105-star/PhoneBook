@@ -9,5 +9,5 @@ class PhoneBook{
     void add();
     void showAll();
     void findByName();
-    void deleteByName();
+    void deleteByName(const std::string& name);
 };

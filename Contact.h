@@ -4,7 +4,7 @@ class Contact{
     public:
     Contact(std::string name, std::string PhoneNumber, std::string email);
     ~Contact();
-    void print();
+    void print() const;
     std::string getname() const;
     std::string getphonenumber()const;
     std::string getemail() const;
